@@ -4,7 +4,7 @@ group = "com.example.todokotlin.presentation"
 
 plugins {
     id("spring-boot-conventions")
-    id("com.google.protobuf") version "0.9.5"
+    id("com.google.protobuf") version "0.10.1"
 }
 
 dependencies {
